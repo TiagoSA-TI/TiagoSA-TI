@@ -1,8 +1,3 @@
-<!-- Banner -->
-<p align="center">
-  <img src="SEU-BANNER.gif" width="100%">
-</p>
-
 <h1 align="center">
   ✨ Olá, eu sou Tiago  👋
 </h1>
@@ -26,6 +21,12 @@
     alt="Typing SVG"
   />
 </p>
+
+---
+
+## Projetos em destaque
+
+**[VARION Airlines](https://github.com/TiagoSA-TI/VARION-Airlines)** · Coordenei a equipe de TI e desenvolvi o site de uma companhia aérea fictícia, com busca de voos, seleção de assentos e reserva simulada.
 
 ---
 
